@@ -80,7 +80,7 @@ public class Main
         // order to execute.
         //
 
-        String spec = "artifact:merlin/merlin-impl#3.3-SNAPSHOT";
+        String spec = @artifact:jar:avalon/merlin/avalon-merlin-impl#SNAPSHOT@;
         Artifact artifact = Artifact.createArtifact( spec );
         Builder builder = context.newBuilder( artifact );
 

@@ -7,13 +7,13 @@
 
       <div class="subsection"><span class="subsection-header">Overview</span>
         <p>
-A <a class="doclink" href="../../../../..//api/org/apache/avalon/framework/service/ServiceManager.html">ServiceManager</a> 
+A <a class="doclink" href="../../../../../avalon/runtime/SNAPSHOT/api/org/apache/avalon/framework/service/ServiceManager.html">ServiceManager</a> 
 is used as a mechanisms to provide dependent services to a component.  A 
 component implementation declares dependencies using the 
 <a class="doclink" href="../../../system/meta/tags/dependency.html">@avalon.dependency</a> tag.
 Dependencies may be declared relative to the component constructor or through 
 the optional 
-<a class="doclink" href="../../../../..//api/org/apache/avalon/framework/service/Serviceable.html">Serviceable</a> 
+<a class="doclink" href="../../../../../avalon/runtime/SNAPSHOT/api/org/apache/avalon/framework/service/Serviceable.html">Serviceable</a> 
 delivery interface.
         </p>
         <p>
@@ -43,9 +43,9 @@ delivery interface.
 
       <div class="subsection"><span class="subsection-header">Lookup and Release Semantics</span>
         <p>
-Services are aquired by passing the dependency key under the lookup operation.  If no key is declared, the component can aquire the service using the value of the type attribute.  When a component no longer requires a service it can relase the service, thereby notifying the container that the service instance is no longer required.   While release of a service is optional, component authors shyould be aware that the component implementation underlying the service may be pooled. As such, release of the service may have a direct impact on memory consumption and overall performance.
+Services are aquired by passing the dependency key under the lookup operation.  If no key is declared, the component can aquire the service using the value of the type attribute.  When a component no longer requires a service it can relase the service, thereby notifying the container that the service instance is no longer required.   While release of a service is optional, component authors should be aware that the component implementation underlying the service may be pooled. As such, release of the service may have a direct impact on memory consumption and overall performance.
         </p>
-        <p><i>Example of an aquisition and relace cycle.</i></p>
+        <p><i>Example of an aquisition and release cycle.</i></p>
 <pre class="source">
    /**
     * Creation of a new instance during which a service is aquired,
