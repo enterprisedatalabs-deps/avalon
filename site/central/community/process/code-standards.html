@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<html xmlns="http://www.w3.org/1999/xhtml"><head><title>Avalon Central</title><link type="text/css" rel="stylesheet" href="../../../styles/style.css"/></head><body><table class="logobar"><tr><td class="panelleft"><img alt="link" src="../../../images/feather.jpg"/></td><td class="panelmiddle"><div class="project">Avalon</div><div class="title">Avalon Central</div></td><td class="panelright"/></tr></table><div class="categorybar" dir="\central\community\process"><a class="homecategory" href="../../../index.html">
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"><head><title>Avalon Central</title><link type="text/css" rel="stylesheet" href="../../../styles/style.css" /></head><body><table class="logobar"><tr><td class="panelleft"><img alt="link" src="../../../images/feather.jpg" /></td><td class="panelmiddle"><div class="project">Avalon</div><div class="title">Avalon Central</div></td><td class="panelright" /></tr></table><div class="categorybar" dir="/central/community/process"><a class="homecategory" href="../../../index.html">
         Home
       </a><a class="category" href="../../../planet/components/index.html">Planet</a><a class="category" href="../../../products/runtime/index.html">Products</a><a class="category-selected" href="../../../central/about/index.html">Central</a></div><div class="menubar"><div class="menu"><div class="menu"><div class="menu"><a class="menuitem" href="../../about/index.html">Welcome</a><a class="menuitem-selected" href="../../community/index.html">Community</a><a class="menuitem" href="../../cop/index.html">Concepts</a><a class="menuitem" href="../../resources/index.html">Resources</a><a class="menuitem" href="../../tools/index.html">Developer Tools</a><a class="menuitem" href="../../laboratory/index.html">Avalon Laboratory</a><a class="menuitem" href="../../legacy/index.html">Legacy Content</a><a class="menuitem" href="../../dpml/index.html">DPML</a></div><a class="menuitem" href="../who/index.html">People</a><a class="menuitem-selected" href="../process/index.html">Process</a><a class="menuitem" href="../history/index.html">History</a></div><a class="menuitem" href="pmc/index.html">PMC</a><a class="menuitem" href="mission.html">Charter</a><a class="menuitem-selected" href="code-standards.html">Coding Standards</a><a class="menuitem" href="release.html">Release Management</a></div></div><div class="content">
 <div class="section"><span class="section-header">Coding Standards</span>
@@ -39,7 +40,7 @@ while( true )
     // code here
 }
 
-</pre><div class="source-title"><span class="source-title"/></div>
+</pre><div class="source-title"><span class="source-title" /></div>
 
 <p>The preference is to include extra spaces between parenthesis and expression.
 For example;
@@ -48,7 +49,7 @@ For example;
 
 if( foo )
 
-</pre><div class="source-title"><span class="source-title"/></div>
+</pre><div class="source-title"><span class="source-title" /></div>
 <p>4 spaces. <strong>NO</strong> tabs. Period. We understand that a lot of you like
 to use tabs, but the fact of the matter is that in a distributed development
 environment, when the cvs commit messages get sent to a mailing list, they
@@ -56,7 +57,7 @@ are almost impossible to read if you use tabs.</p>
 
 <p>In Emacs-speak, this translates to the following command:</p>
 
-<pre class="source">(setq-default tab-width 4 indent-tabs-mode nil)</pre><div class="source-title"><span class="source-title"/></div>
+<pre class="source">(setq-default tab-width 4 indent-tabs-mode nil)</pre><div class="source-title"><span class="source-title" /></div>
 
 <p>In vim, having the following in your .vimrc will help:</p>
 <pre class="source">
@@ -64,7 +65,7 @@ set tabstop=4
 set expandtab
 set list
 set listchars=tab:&gt;.
-</pre><div class="source-title"><span class="source-title"/></div>
+</pre><div class="source-title"><span class="source-title" /></div>
 
 <p>Unix linefeeds for all .java source code files. Other platform specific
 files should have the platform specific linefeeds.</p>
@@ -82,7 +83,7 @@ top of the file. For .java files the preferred Javadoc format is:</p>
 
 <pre class="source">
 @author &lt;a href="mailto:user@domain.com"&gt;John Doe&lt;/a&gt;
-</pre><div class="source-title"><span class="source-title"/></div>
+</pre><div class="source-title"><span class="source-title" /></div>
 
  <p>Indent comments on an 80 column basis and the code on a
  100 column basis, using two more indents when a line must be wrapped.</p>
@@ -105,7 +106,7 @@ while( myListIterator.hasNext() )
 {
     final String myString = (String)myListIterator.next();
 }
-</pre><div class="source-title"><span class="source-title"/></div>
+</pre><div class="source-title"><span class="source-title" /></div>
 
 <p>Variables should be descriptive and ideally English words. The exceptions
 being loop counters (usually use i, j and k), exceptions (use concatenation
@@ -127,14 +128,14 @@ catch( final IndexOutOfBoundsException ioobe )
 {
     // some stuff
 }
-</pre><div class="source-title"><span class="source-title"/></div>
+</pre><div class="source-title"><span class="source-title" /></div>
 <p>
 Use String concatenation except in extremely performance sensitive
 sections. This leaves StringBuffer optimization to the compiler.
 So use:</p>
 <pre class="source">
 final String myString = "test " + "for " + "performances";
-</pre><div class="source-title"><span class="source-title"/></div>
+</pre><div class="source-title"><span class="source-title" /></div>
 <p>Try not to declare a method as 'synchronized'.  If a method accesses
 a shared resource then surround accesses to that resource with
 a synchronized block. Ideally the synchronized block should surround
@@ -151,7 +152,7 @@ public void sharedMethod()
 
     System.out.println( display );
 }
-</pre><div class="source-title"><span class="source-title"/></div>
+</pre><div class="source-title"><span class="source-title" /></div>
 <p>If you are within a static method, then you may have to create
 a static object whose sole purpose in life is to provide the
 lock you need. Alternatively you could use the Class object for
@@ -166,12 +167,12 @@ class MyClass
     Class m_class = MyClass.class;
     int m_users;
 }
-</pre><div class="source-title"><span class="source-title"/></div>
+</pre><div class="source-title"><span class="source-title" /></div>
 
 <p>Don't chain method calls. The below:</p>
 <pre class="source">
 Thing thing = (MyThing)myObject.doSomething().doSomethingElse().getMyThing();
-</pre><div class="source-title"><span class="source-title"/></div>
+</pre><div class="source-title"><span class="source-title" /></div>
 <p>is considered bad practice because it hides problems relating to
 synchronization, resource management, etc. The example above might
 become:</p>
@@ -179,7 +180,7 @@ become:</p>
 final MySomething something = myObject.doSomething();
 final MyElse somethingElse = something.doSomethingElse();
 Thing thing = somethingElse.getMyThing();
-</pre><div class="source-title"><span class="source-title"/></div>
+</pre><div class="source-title"><span class="source-title" /></div>
 <p>The extra typing will help keep the code bug-free.</p>
 
 <p>Thanks for your cooperation.</p>
@@ -188,4 +189,4 @@ Thing thing = somethingElse.getMyThing();
 
 </div>
 
-</div><div class="footer"><span class="copyright">Copyright 2004, The Apache Software Foundation All rights reserved.</span><div class="views"><a class="viewlink" id="xmllink" href=""><img src="../../../images/xml.gif"/></a></div></div></body></html>
+</div><div class="footer"><span class="copyright">Copyright 2004, The Apache Software Foundation All rights reserved.</span><div class="views"><a class="viewlink" id="xmllink" href=""><img src="../../../images/xml.gif" /></a></div></div></body></html>

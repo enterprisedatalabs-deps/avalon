@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<html xmlns="http://www.w3.org/1999/xhtml"><head><title>Using Avalon Frameowork</title><link type="text/css" rel="stylesheet" href="../../../styles/style.css"/></head><body><table class="logobar"><tr><td class="panelleft"><img alt="link" src="../../../images/feather.jpg"/></td><td class="panelmiddle"><div class="project">Avalon</div><div class="title">Using Avalon Frameowork</div></td><td class="panelright"/></tr></table><div class="categorybar" dir="\central\laboratory\developing"><a class="homecategory" href="../../../index.html">
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"><head><title>Using Avalon Frameowork</title><link type="text/css" rel="stylesheet" href="../../../styles/style.css" /></head><body><table class="logobar"><tr><td class="panelleft"><img alt="link" src="../../../images/feather.jpg" /></td><td class="panelmiddle"><div class="project">Avalon</div><div class="title">Using Avalon Frameowork</div></td><td class="panelright" /></tr></table><div class="categorybar" dir="/central/laboratory/developing"><a class="homecategory" href="../../../index.html">
         Home
       </a><a class="category" href="../../../planet/components/index.html">Planet</a><a class="category" href="../../../products/runtime/index.html">Products</a><a class="category-selected" href="../../../central/about/index.html">Central</a></div><div class="menubar"><div class="menu"><div class="menu"><div class="menu"><a class="menuitem" href="../../about/index.html">Welcome</a><a class="menuitem" href="../../community/index.html">Community</a><a class="menuitem" href="../../cop/index.html">Concepts</a><a class="menuitem" href="../../resources/index.html">Resources</a><a class="menuitem" href="../../tools/index.html">Developer Tools</a><a class="menuitem-selected" href="../../laboratory/index.html">Avalon Laboratory</a><a class="menuitem" href="../../legacy/index.html">Legacy Content</a><a class="menuitem" href="../../dpml/index.html">DPML</a></div><a class="menuitem" href="../studio/index.html">Studio</a><a class="menuitem" href="../discovery/index.html">Discovery</a><a class="menuitem" href="../castle/index.html">Castle</a></div><a class="menuitem" href="index.html">Introduction</a><a class="menuitem" href="introduction.html">Overview</a><a class="menuitem" href="decomposing.html">Decomposition</a><a class="menuitem" href="framework.html">Avalon Framework</a><a class="menuitem" href="merlin.html">Avalon Merlin</a><a class="menuitem" href="repository.html">Avalon Repository</a><a class="menuitem" href="logging.html">Avalon Logging</a><a class="menuitem" href="implementing.html">Using the framework</a><a class="menuitem" href="compatiblity.html">Compatibility with Avalon</a><a class="menuitem" href="strategies.html">Development Strategies</a><a class="menuitem" href="conclusion.html">Conclusion</a><a class="menuitem" href="authors.html">Authors</a></div></div><div class="content">
   <div class="section"><span class="section-header">Using Avalon Framework</span>
@@ -175,7 +176,7 @@ implements DocumentRepository , Configurable, Serviceable, Initializable,
     }
 }
 
-      </pre><div class="source-title"><span class="source-title"/></div>
+      </pre><div class="source-title"><span class="source-title" /></div>
       <p>
         You will notice some constructs in the above code.  When you are
         designing with security in mind, you should explicitly enforce every
@@ -265,7 +266,7 @@ class ContainerComponent implements Initializable, Disposable
     }
 }
 
-        </pre><div class="source-title"><span class="source-title"/></div>
+        </pre><div class="source-title"><span class="source-title" /></div>
         <p>
           For the sake of brevity, I removed all the explicit checking from the
           above code.  You can see that manually creating and managing
@@ -437,7 +438,7 @@ class ContainerComponent implements Initializable, Disposable
     }
 }
 
-        </pre><div class="source-title"><span class="source-title"/></div>
+        </pre><div class="source-title"><span class="source-title" /></div>
         <p>
           At this point, we only saved ourselves a few lines of code.  We still
           manually created our Configuration object, we still had to set the
@@ -488,7 +489,7 @@ class ContainerComponent implements Initializable, Disposable
   &lt;/component&gt;
 &lt;/my-system&gt;
 
-        </pre><div class="source-title"><span class="source-title"/></div>
+        </pre><div class="source-title"><span class="source-title" /></div>
         <p>
           The root element can be anything you want.  You will notice that we
           now have several Components defined.  We have our familiar
@@ -503,7 +504,7 @@ class ContainerComponent implements Initializable, Disposable
 DefaultConfigurationBuilder builder = new DefaultConfigurationBuilder();
 Configuration systemConf = builder.buildFromFile("/path/to/file.xconf");
 
-        </pre><div class="source-title"><span class="source-title"/></div>
+        </pre><div class="source-title"><span class="source-title" /></div>
         <p>
           This does simplify all the code we had for hand-building the
           Configuration element earlier, and it limits the amount of
@@ -537,7 +538,7 @@ class ContainerComponent implements Initializable, Disposable {
     }
 }
 
-        </pre><div class="source-title"><span class="source-title"/></div>
+        </pre><div class="source-title"><span class="source-title" /></div>
         <p>
           Isn't this amazing?  We have more than twice the number Components
           initialized and ready for use with less than half the code (six lines
@@ -555,7 +556,7 @@ class ContainerComponent implements Initializable, Disposable {
           Excalibur reads each "component-instance" element and performs the
           same type of operation as before-this time mapping to the hint entry.
         </p>
-        <div class="section"><span class="section-header"/>
+        <div class="section"><span class="section-header" />
           <title>Making the Configuration Pretty</title>
           <p>
             We can manage the configuration file's appearance with the use of
@@ -577,7 +578,7 @@ interface RoleManager
     String getDefaultClassNameForHint( String hint, String shorthand );
 }
 
-          </pre><div class="source-title"><span class="source-title"/></div>
+          </pre><div class="source-title"><span class="source-title" /></div>
           <p>
             Let's take a look at how Excalibur uses the RoleManager in our
             scheme.  First, Excalibur will cycle through all the elements that
@@ -618,7 +619,7 @@ interface RoleManager
     default-class="org.apache.bizserver.docs.DocumentGuardianComponent"/&gt;
 &lt;/role-list&gt;
 
-          </pre><div class="source-title"><span class="source-title"/></div>
+          </pre><div class="source-title"><span class="source-title" /></div>
           <p>
             In order to use the RoleManager, you do need to alter the
             "initialize" method of our Container class.  You are using the
@@ -648,7 +649,7 @@ this.manager.setRoleManager( roles );
 this.manager.configure( sysConfig );
 this.manager.initialize();
 
-          </pre><div class="source-title"><span class="source-title"/></div>
+          </pre><div class="source-title"><span class="source-title" /></div>
           <p>
             Since we added six more lines of code, we need to see what it
             bought us.  Our final configuration file can be written like this:
@@ -683,7 +684,7 @@ this.manager.initialize();
   &lt;/guardian&gt;
 &lt;/my-system&gt;
 
-          </pre><div class="source-title"><span class="source-title"/></div>
+          </pre><div class="source-title"><span class="source-title" /></div>
           <p>
             As you can see, this is much more readable than how we started.
             Now we can add any number of components to our system, and we won't
@@ -765,7 +766,7 @@ class MyClass implements Serviceable, Disposable
     }
 }
 
-        </pre><div class="source-title"><span class="source-title"/></div>
+        </pre><div class="source-title"><span class="source-title" /></div>
         <p>
           As you can see by the sample code, this is easy to follow.  The
           object gets a reference to a Guardian Component when it first
@@ -859,7 +860,7 @@ class MyClass implements Serviceable, Disposable
     }
 }
 
-        </pre><div class="source-title"><span class="source-title"/></div>
+        </pre><div class="source-title"><span class="source-title" /></div>
         <p>
           As you can see, the code is a bit more complex.  In order to
           understand it, you have to understand Exception handling.  This is
@@ -959,7 +960,7 @@ public void myMethod()
     }
 }
 
-      </pre><div class="source-title"><span class="source-title"/></div>
+      </pre><div class="source-title"><span class="source-title" /></div>
       <p>
         As you can see, we got the reference to the ServiceSelector using the
         Role specified for the Component.  We followed the Role naming
@@ -1080,4 +1081,4 @@ public void myMethod()
       </p>
     </div>
   </div>
- </div><div class="footer"><span class="copyright">Copyright 2004, The Apache Software Foundation All rights reserved.</span><div class="views"><a class="viewlink" id="xmllink" href=""><img src="../../../images/xml.gif"/></a></div></div></body></html>
+ </div><div class="footer"><span class="copyright">Copyright 2004, The Apache Software Foundation All rights reserved.</span><div class="views"><a class="viewlink" id="xmllink" href=""><img src="../../../images/xml.gif" /></a></div></div></body></html>

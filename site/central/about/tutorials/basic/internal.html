@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<html xmlns="http://www.w3.org/1999/xhtml"><head><title>Avalon Central</title><link type="text/css" rel="stylesheet" href="../../../../styles/style.css"/></head><body><table class="logobar"><tr><td class="panelleft"><img alt="link" src="../../../../images/feather.jpg"/></td><td class="panelmiddle"><div class="project">Avalon</div><div class="title">Avalon Central</div></td><td class="panelright"/></tr></table><div class="categorybar" dir="\central\about\tutorials\basic"><a class="homecategory" href="../../../../index.html">
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"><head><title>Avalon Central</title><link type="text/css" rel="stylesheet" href="../../../../styles/style.css" /></head><body><table class="logobar"><tr><td class="panelleft"><img alt="link" src="../../../../images/feather.jpg" /></td><td class="panelmiddle"><div class="project">Avalon</div><div class="title">Avalon Central</div></td><td class="panelright" /></tr></table><div class="categorybar" dir="/central/about/tutorials/basic"><a class="homecategory" href="../../../../index.html">
         Home
       </a><a class="category" href="../../../../planet/components/index.html">Planet</a><a class="category" href="../../../../products/runtime/index.html">Products</a><a class="category-selected" href="../../../../central/about/index.html">Central</a></div><div class="menubar"><div class="menu"><div class="menu"><div class="menu"><div class="menu"><a class="menuitem-selected" href="../../../about/index.html">Welcome</a><a class="menuitem" href="../../../community/index.html">Community</a><a class="menuitem" href="../../../cop/index.html">Concepts</a><a class="menuitem" href="../../../resources/index.html">Resources</a><a class="menuitem" href="../../../tools/index.html">Developer Tools</a><a class="menuitem" href="../../../laboratory/index.html">Avalon Laboratory</a><a class="menuitem" href="../../../legacy/index.html">Legacy Content</a><a class="menuitem" href="../../../dpml/index.html">DPML</a></div><a class="menuitem" href="../../license.html">License</a><a class="menuitem" href="../../download.html">Downloads</a><a class="menuitem" href="../../installation/index.html">Installation</a><a class="menuitem-selected" href="../../tutorials/index.html">Tutorials</a><a class="menuitem" href="../../news/index.html">News</a><a class="menuitem" href="../../faq.html">FAQ</a></div><a class="menuitem-selected" href="../basic/index.html">Basic</a><a class="menuitem" href="../advanced/index.html">Advanced</a></div><a class="menuitem" href="creation.html">Hello Block</a><a class="menuitem" href="execution.html">Running Hello</a><a class="menuitem-selected" href="internal.html">Behind the Scenes</a><a class="menuitem" href="config/index.html">Configurations</a><a class="menuitem" href="context/index.html">Contextualization</a><a class="menuitem" href="services.html">Services</a><a class="menuitem" href="dependencies/index.html">Dependencies</a></div></div><div class="content">
     <div class="section"><span class="section-header">Behind the Scenes -info</span>
@@ -50,7 +51,7 @@ Merlin Kernel Environment Listing
 
 -----------------------------------------------------------
 [INFO   ] (tutorial.hello): Hello World!
-</pre><div class="source-title"><span class="source-title"/></div>
+</pre><div class="source-title"><span class="source-title" /></div>
         
       <div class="subsection"><span class="subsection-header">Targetted debugging using -config</span>
 
@@ -66,7 +67,7 @@ Merlin Kernel Environment Listing
     &lt;categories priority="DEBUG"/&gt;
   &lt;/target&gt;
 &lt;/targets&gt;
-</pre><div class="source-title"><span class="source-title"/></div>
+</pre><div class="source-title"><span class="source-title" /></div>
         <p>
         The behind the scenes activity is 
         detailed under the &lt;component-path&gt;.appliance logging category 
@@ -85,7 +86,7 @@ $ merlin -execute target\classes -config conf\config.xml
 [DEBUG  ] (tutorial.hello.lifecycle): etherialization
 [DEBUG  ] (tutorial.hello.lifecycle): applying disposal
 [DEBUG  ] (tutorial.hello): disposal
-</pre><div class="source-title"><span class="source-title"/></div>
+</pre><div class="source-title"><span class="source-title" /></div>
 
         <p>
         The following information presents the above listing step by step.
@@ -99,7 +100,7 @@ $ merlin -execute target\classes -config conf\config.xml
         </p>
 <pre class="source">
 $ merlin -execute target\classes -config conf\config.xml
-</pre><div class="source-title"><span class="source-title"/></div>
+</pre><div class="source-title"><span class="source-title" /></div>
 
         <p>
         The assembly phase checks the component for any service dependencies
@@ -109,7 +110,7 @@ $ merlin -execute target\classes -config conf\config.xml
 
 <pre class="source">
 [DEBUG  ] (tutorial): assembly phase
-</pre><div class="source-title"><span class="source-title"/></div>
+</pre><div class="source-title"><span class="source-title" /></div>
 
         <p>
         As the component has been declared in the block.xml file, the default
@@ -120,7 +121,7 @@ $ merlin -execute target\classes -config conf\config.xml
 
 <pre class="source">
 [DEBUG  ] (tutorial): commissioning component [hello]
-</pre><div class="source-title"><span class="source-title"/></div>
+</pre><div class="source-title"><span class="source-title" /></div>
 
 
         <p>
@@ -131,7 +132,7 @@ $ merlin -execute target\classes -config conf\config.xml
 [DEBUG  ] (tutorial.hello.lifecycle): incarnation
 [DEBUG  ] (tutorial.hello.lifecycle): instantiating component with 1 arguments.
 [INFO   ] (tutorial.hello): Hello World!
-</pre><div class="source-title"><span class="source-title"/></div>
+</pre><div class="source-title"><span class="source-title" /></div>
 
         <p>
         If the component implements any lifecycle interfaces, the container
@@ -142,7 +143,7 @@ $ merlin -execute target\classes -config conf\config.xml
 
 <pre class="source">
 [DEBUG  ] (tutorial): commissioning of [hello] completed in 93 milliseconds
-</pre><div class="source-title"><span class="source-title"/></div>
+</pre><div class="source-title"><span class="source-title" /></div>
 
         <p>
         When merlin is launched in execute mode (using the -execute command
@@ -159,7 +160,7 @@ $ merlin -execute target\classes -config conf\config.xml
 <pre class="source">
 [DEBUG  ] (tutorial): decommissioning
 [DEBUG  ] (tutorial.hello.lifecycle): etherialization
-</pre><div class="source-title"><span class="source-title"/></div>
+</pre><div class="source-title"><span class="source-title" /></div>
 
       </div>
 
@@ -238,7 +239,7 @@ $ merlin -execute target\classes -debug
 [DEBUG  ] (kernel): disposal
 [DEBUG  ] (kernel): shutdown event
 [DEBUG  ] (kernel): disposal
-</pre><div class="source-title"><span class="source-title"/></div>
+</pre><div class="source-title"><span class="source-title" /></div>
 
       </div>
 
@@ -252,4 +253,4 @@ $ merlin -execute target\classes -debug
       </div>
 
     </div>
-  </div><div class="footer"><span class="copyright">Copyright 2004, The Apache Software Foundation All rights reserved.</span><div class="views"><a class="viewlink" id="xmllink" href=""><img src="../../../../images/xml.gif"/></a></div></div></body></html>
+  </div><div class="footer"><span class="copyright">Copyright 2004, The Apache Software Foundation All rights reserved.</span><div class="views"><a class="viewlink" id="xmllink" href=""><img src="../../../../images/xml.gif" /></a></div></div></body></html>

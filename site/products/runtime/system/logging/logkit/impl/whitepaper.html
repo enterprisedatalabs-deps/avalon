@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<html xmlns="http://www.w3.org/1999/xhtml"><head><title>Logkit - Whitepaper</title><link type="text/css" rel="stylesheet" href="../../../../../../styles/style.css"/></head><body><table class="logobar"><tr><td class="panelleft"><img alt="link" src="../../../../../../images/feather.jpg"/></td><td class="panelmiddle"><div class="project">Avalon</div><div class="title">Logkit - Whitepaper</div></td><td class="panelright"/></tr></table><div class="categorybar" dir="\products\runtime\system\logging\logkit\impl"><a class="homecategory" href="../../../../../../index.html">
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"><head><title>Logkit - Whitepaper</title><link type="text/css" rel="stylesheet" href="../../../../../../styles/style.css" /></head><body><table class="logobar"><tr><td class="panelleft"><img alt="link" src="../../../../../../images/feather.jpg" /></td><td class="panelmiddle"><div class="project">Avalon</div><div class="title">Logkit - Whitepaper</div></td><td class="panelright" /></tr></table><div class="categorybar" dir="/products/runtime/system/logging/logkit/impl"><a class="homecategory" href="../../../../../../index.html">
         Home
       </a><a class="category" href="../../../../../../planet/components/index.html">Planet</a><a class="category-selected" href="../../../../../../products/runtime/index.html">Products</a><a class="category" href="../../../../../../central/about/index.html">Central</a></div><div class="menubar"><div class="menu"><div class="menu"><div class="menu"><div class="menu"><div class="menu"><div class="menu"><a class="menuitem-selected" href="../../../../../runtime/index.html">Merlin Runtime</a></div><a class="menuitem" href="../../../../execmodes/index.html">Execution</a><a class="menuitem" href="../../../../reference/index.html">Specification</a><a class="menuitem-selected" href="../../../../system/index.html">Systems</a><a class="menuitem" href="../../../../javadoc/index.html">Javadoc</a></div><a class="menuitem" href="../../../meta/index.html">Meta</a><a class="menuitem" href="../../../composition.html">Composition</a><a class="menuitem" href="../../../activation.html">Activation</a><a class="menuitem" href="../../../repository/index.html">Repository</a><a class="menuitem-selected" href="../../../logging/index.html">Logging</a><a class="menuitem" href="../../../util/index.html">Util</a></div><a class="menuitem" href="../../api/index.html">API</a><a class="menuitem-selected" href="../../logkit/index.html">LogKit</a><a class="menuitem" href="../../log4j/index.html">Log4J</a></div><a class="menuitem" href="../whitepaper.html">Whitepaper</a><a class="menuitem" href="../targets/index.html">Configuration</a><a class="menuitem" href="../examples/index.html">Examples</a></div><a class="menuitem" href="features.html">Features</a><a class="menuitem-selected" href="whitepaper.html">Whitepaper</a></div></div><div class="content">
     <div class="section"><span class="section-header">Abstract</span>
@@ -56,31 +57,31 @@
       <ul>
         <li>
           <strong>DEBUG:</strong>
-          <br/>
+          <br />
           Developer oriented messages, usually used during development of the 
           product.
         </li>
         <li>
           <strong>INFO:</strong>
-          <br/>
+          <br />
           Useful information messages such as state changes, client connection, 
           user login etc.
         </li>
         <li>
           <strong>WARN:</strong>
-          <br/>
+          <br />
           A problem or conflict has occurred but it may be recoverable, then
           again it could be the start of the system failing.
         </li>
         <li>
           <strong>ERROR:</strong>
-          <br/>
+          <br />
           A problem has occurred but it is not fatal. The system will still 
           function.
         </li>
         <li>
           <strong>FATAL_ERROR:</strong>
-          <br/>
+          <br />
           Something caused whole system to fail. This indicates that an 
           administrator should restart the system and try to fix the problem 
           that caused the failure.
@@ -121,7 +122,7 @@ if( logger.isDebugEnabled() )
         "\tVar3 value: " + var3 + ".";
     logger.debug( message );
 }
-      </pre><div class="source-title"><span class="source-title"/></div>
+      </pre><div class="source-title"><span class="source-title" /></div>
     </div>
     <div class="section"><span class="section-header">Categories</span>
       <p>
@@ -209,7 +210,7 @@ Thread thread = new Thread( asyncTarget );
 thread.setPriority( Thread.MIN_PRIORITY );
 thread.start();
 logger.setLogTargets( new LogTarget[] { asyncTarget } );
-        </pre><div class="source-title"><span class="source-title"/></div>
+        </pre><div class="source-title"><span class="source-title" /></div>
       </div>
     </div>
     <div class="section"><span class="section-header">Formatters</span>
@@ -251,7 +252,7 @@ output: DEBUG   123   [network]: This is another debug message
 format: "%7.7{priority} %5.5{rtime} [%10.{category}]: %{message}\n"
 output: DEBUG   123   [network.interceptor.connected]: This is a debug message
 output: DEBUG   123   [network   ]: This is another debug message
-      </pre><div class="source-title"><span class="source-title"/></div>
+      </pre><div class="source-title"><span class="source-title" /></div>
       <p>
         There is also ExtendedPatternFormatter that allows two extra fields, 
         namely "method" and "thread". The "method" field attempts to determine 
@@ -294,7 +295,7 @@ output: DEBUG   [192.168.1.1]: This is logging about internal network interface
 output: DEBUG   [203.121.1.2]: This is logging about external network interface
 format: "%7.7{priority} [%{context:user}]: %{message}\n"
 output: DEBUG   [Barney Rubble]: This is a debug message
-      </pre><div class="source-title"><span class="source-title"/></div>
+      </pre><div class="source-title"><span class="source-title" /></div>
       <p>
         <em>Warning:</em>
         Older versions of LogKit also incorporated a ContextStack that offered 
@@ -327,7 +328,7 @@ context.set( "jvmid", myJvmId );
 context.makeReadOnly();
 //bind new ContextMap to current thread and subthreads
 ContextMap.bind( context );
-      </pre><div class="source-title"><span class="source-title"/></div>
+      </pre><div class="source-title"><span class="source-title" /></div>
     </div>
     <div class="section"><span class="section-header">Examples</span>
       <p>
@@ -340,7 +341,7 @@ ContextMap.bind( context );
 Logger logger = Hierarchy.getDefaultHierarchy().getLoggerFor("myCategory");
 logger.setPriority( Priority.DEBUG );
 logger.debug( "This is a debug message" );
-      </pre><div class="source-title"><span class="source-title"/></div>
+      </pre><div class="source-title"><span class="source-title" /></div>
       <pre class="source">
 //Create a Log filter that writes to servlet Containers log
 //If priority greater than ERROR
@@ -377,7 +378,7 @@ if( null == logLevel )
 //Set log targets parameter based on init parameters
 Priority priority = Priority.getPriorityForName( logLevel );
 myLogger.setPriority( priority );
-      </pre><div class="source-title"><span class="source-title"/></div>
+      </pre><div class="source-title"><span class="source-title" /></div>
     </div>
     <div class="section"><span class="section-header">Conclusion</span>
       <p>
@@ -388,4 +389,4 @@ myLogger.setPriority( priority );
         in a secure environment by limiting client access to hierarchies.
       </p>
     </div>
-  </div><div class="footer"><span class="copyright">Copyright 2004, The Apache Software Foundation All rights reserved.</span><div class="views"><a class="viewlink" id="xmllink" href=""><img src="../../../../../../images/xml.gif"/></a></div></div></body></html>
+  </div><div class="footer"><span class="copyright">Copyright 2004, The Apache Software Foundation All rights reserved.</span><div class="views"><a class="viewlink" id="xmllink" href=""><img src="../../../../../../images/xml.gif" /></a></div></div></body></html>
