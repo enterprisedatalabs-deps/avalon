@@ -5,18 +5,18 @@
  * version 1.1, a copy of which has been included  with this distribution in
  * the LICENSE.txt file.
  */
-package org.apache.avalon.phoenix.metainfo;
+package org.apache.avalon.phoenix.metadata;
 
 /**
  * @todo description
  *
  * @author ifedorenko
  */
-public class InvocationInterceptorDescriptor
+public class InterceptorMetaData
 {
     private final String m_classname;
 
-    public InvocationInterceptorDescriptor( final String classname )
+    public InterceptorMetaData( final String classname )
     {
         m_classname = classname;
     }
