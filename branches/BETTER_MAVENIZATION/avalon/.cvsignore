@@ -1,0 +1,14 @@
+maven.log
+velocity.log
+target
+ant.properties
+dist
+distributions
+*.el
+*.ipr
+docs
+todo
+.classpath
+.project
+build.xml
+build.properties
