@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+
+<profiles>
+   
+   <!-- 
+   A packaged profile is equivalent to a component declaration inside a container, 
+   except that it is provided by a component type.  A PACKAGED profiles take priority
+   over an IMPLICIT profile. An EXPLICIT profile declared inside a container definition 
+   will take priority over PACKAGED profiles.
+   -->
+ 
+   <profile name="basic">
+     <context class="org.apache.avalon.playground.basic.BasicContextImp">
+       <entry key="home">
+         <import key="urn:avalon:home"/>
+       </entry>
+       <entry key="location">
+         <constructor>Paris</constructor>
+       </entry>
+     </context>
+   </profile>
+
+</profiles>
+

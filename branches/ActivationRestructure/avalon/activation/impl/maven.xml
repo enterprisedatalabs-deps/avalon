@@ -1,0 +1,12 @@
+<project 
+  default="jar:install-snapshot" 
+  xmlns:maven="jelly:maven" 
+  xmlns:j="jelly:core" 
+  xmlns:util="jelly:util" 
+  xmlns:ant="jelly:ant">
+
+  <postGoal name="test:compile">
+    <attainGoal name="avalon:meta"/>
+  </postGoal>
+
+</project>

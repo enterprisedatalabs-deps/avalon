@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<!DOCTYPE type
+      PUBLIC "-//AVALON/Component Type DTD Version 1.0//EN"
+             "http://avalon.apache.org/dtds/meta/type_1_1.dtd" >
+
+<type>
+
+  <info>
+    <name>simple</name>
+    <lifestyle>singleton</lifestyle>
+    <attributes>
+      <attribute key="urn:activation:proxy" value="false"/>
+    </attributes>
+  </info>
+
+  <services>
+    <service type="org.apache.avalon.playground.SimpleService"/>
+  </services>
+
+  <dependencies>
+
+      <!-- 
+      Declaration of the services that this component type is 
+      dependent on.
+      -->
+      <dependency type="org.apache.avalon.playground.basic.BasicService" version="1.1" role="basic"/>
+
+  </dependencies>
+
+  <!-- 
+  Declaration of the extended lifecycle phases that this component type will require.  
+  Each phase element contains a reference to a lifecycle phase interface that 
+  the container has to manage.
+  -->
+  <stages>
+     <stage id="urn:avalon.playground:exploitable" />
+     <stage id="urn:avalon.playground:demonstratable"/>
+  </stages>
+
+</type>
+
