@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><title>Avalon Central</title><link type="text/css" rel="stylesheet" href="../../styles/style.css"/></head><body><table class="logobar"><tr><td class="panelleft"><img src="../../images/feather.jpg"/></td><td class="panelmiddle"><div class="project">Avalon</div><div class="title">Avalon Central</div></td><td class="panelright"/></tr></table><div class="categorybar" dir="\central\about"><a class="homecategory" href="../../index.html">
+        Home
+      </a><a class="category" href="../../planet/components/index.html">Planet</a><a class="category" href="../../products/runtime/index.html">Products</a><a class="category-selected" href="../../central/about/index.html">Central</a></div><div class="menubar"><div class="menu"><div class="menu"><a class="menuitem-selected" href="../about/index.html">Welcome</a><a class="menuitem" href="../community/index.html">Community</a><a class="menuitem" href="../cop/index.html">Concepts</a><a class="menuitem" href="../resources/index.html">Resources</a><a class="menuitem" href="../tools/index.html">Developer Tools</a><a class="menuitem" href="../laboratory/index.html">Avalon Laboratory</a><a class="menuitem" href="../legacy/index.html">Legacy Content</a><a class="menuitem" href="../dpml/index.html">DPML</a></div><a class="menuitem" href="license.html">License</a><a class="menuitem" href="download.cgiindex.html">Downloads</a><a class="menuitem" href="installation/index.html">Installation</a><a class="menuitem" href="tutorials/index.html">Tutorials</a><a class="menuitem" href="news/index.html">News</a><a class="menuitem" href="faq.html">FAQ</a></div></div><div class="content">
+    <div class="section"><span class="section-header">Avalon Download Site</span>
+      <p>
+        Use the links below to download a binary distribution of
+        Avalon from one of our mirrors.  It's a good idea to
+        <a class="doclink" href="[location]#Verify Releases">verify the integrity</a>
+        of the downloaded files using signatures downloaded from our
+        main distribution directory.
+      </p>
+
+      <p>
+        Avalon is distributed as <code>zip</code> and <code>tar.gz</code>
+        archives - the contents are the same. Please note that the <code>tar.gz</code>
+        archives contain file names longer than 100 characters and have been
+        created using GNU tar extensions.  They must be untarred with a GNU
+        compatible version of <code>tar</code>.
+      </p>
+
+      <p>
+        If you do not see the file you need in the links below, please
+        see the <a class="doclink" href="http://www.apache.org/dist/avalon/">master
+        distribution directory</a> or, preferably, its
+        <a class="doclink" href="[preferred]/avalon/">mirror</a>.
+      </p>
+
+      <a class="doclink" href=""/>
+      <div class="subsection"><span class="subsection-header">Mirror</span>
+        <p>
+          You are currently using the <strong>[preferred]</strong>.
+          If you encounter a problem with this mirror, please select another
+          mirror.  If all mirrors are failing, there are <em>backup</em>
+          mirrors (at the end of the mirrors list) that should be available.
+        </p>
+      
+        <form action="[location]" method="get" id="SelectMirror">
+<p>Other mirrors: </p><select name="Preferred">
+[if-any http]
+  [for http]<option value="[http]">[http]</option>[end]
+[end]
+[if-any ftp]
+  [for ftp]<option value="[ftp]">[ftp]</option>[end]
+[end]
+[if-any backup]
+  [for backup]<option value="[backup]">[backup] (backup)</option>[end]
+[end]
+          </select>
+          <input type="submit" value="Change"/>
+        </form>
+
+      </div>
+      
+      <a class="doclink" href=""/>
+      <div class="subsection"><span class="subsection-header">License</span>
+        <p>
+          All avalon products are distributed under the terms of The Apache 
+          Software License (version 2.0). See our 
+          <a class="doclink" href="../..//license.html">License</a> page, or the LICENSE.txt 
+          files included in each distribution.
+        </p>
+      </div>
+      
+      <a class="doclink" href=""/>
+      <div class="subsection"><span class="subsection-header">Product Downloads</span>
+        <p>
+          Here's a list of the most commonly requested distributions. You can
+          <a class="doclink" href="[preferred]/avalon/">browse</a> the repository for a full
+          range of our various distributions, including older versions.
+        </p>
+        <p>
+          Please note: we're still filling up this list; its incomplete
+          at the moment.
+        </p>
+      </div>
+
+      <a class="doclink" href=""/>
+      <div class="subsection"><span class="subsection-header">Products</span>
+        
+        <table>
+          <tr row="odd">
+            <th>Product</th>
+            <th>Binary</th>
+            <th>Source</th>
+            <th>Jars</th>
+          </tr>
+          <tr row="even">
+            <td><a class="doclink" href="../..//framework/">Avalon-Framework</a></td>
+            <td><a class="doclink" href="[preferred]/avalon/framework/binaries">binaries</a></td>
+            <td><a class="doclink" href="[preferred]/avalon/framework/source">source</a></td>
+            <td><a class="doclink" href="[preferred]/avalon/framework/jars">jars</a></td>
+          </tr>
+          <tr row="odd">
+            <td><a class="doclink" href="../..//logkit/">Avalon-Logkit</a></td>
+            <td><a class="doclink" href="[preferred]/avalon/logkit/binaries">binaries</a></td>
+            <td><a class="doclink" href="[preferred]/avalon/logkit/source">browse</a></td>
+            <td><a class="doclink" href="[preferred]/avalon/logkit/jars">jars</a></td>
+          </tr>
+          <tr row="even">
+            <td><a class="doclink" href="../..//merlin/">Avalon-Merlin</a></td>
+            <td><a class="doclink" href="[preferred]/avalon/merlin/binaries">binaries</a></td>
+            <td><a class="doclink" href="[preferred]/avalon/merlin/source">browse</a></td>
+            <td><a class="doclink" href="[preferred]/avalon/merlin/jars">jars</a></td>
+          </tr>
+        </table>
+      </div>
+
+      <a class="doclink" href=""/>      
+      <div class="subsection"><span class="subsection-header">Legacy Material</span>
+        <table border="1" width="100%" cellspacing="2" cellpadding="3">
+          <tr row="odd">
+            <th>Product</th>
+            <th>Binary</th>
+            <th>Source</th>
+            <th>Jars</th>
+          </tr>
+          <tr row="even">
+            <td><a class="doclink" href="../..//excalibur/fortress/">Avalon-Fortress</a></td>
+            <td><a class="doclink" href="[preferred]/avalon/avalon-fortress/binaries">binaries</a></td>
+            <td><a class="doclink" href="[preferred]/avalon/avalon-fortress/source">browse</a></td>
+            <td><a class="doclink" href="[preferred]/avalon/avalon-fortress/jars">jars</a></td>
+          </tr>
+          <tr row="odd">
+            <td><a class="doclink" href="../..//phoenix/">Avalon-Phoenix</a></td>
+            <td><a class="doclink" href="[preferred]/avalon/phoenix/binaries">binaries</a></td>
+            <td><a class="doclink" href="[preferred]/avalon/phoenix/source">browse</a></td>
+            <td><a class="doclink" href="[preferred]/avalon/phoenix/jars">jars</a></td>
+          </tr>
+        </table>
+      </div>
+            
+      <a class="doclink" href=""/>
+      <div class="subsection"><span class="subsection-header">Verify Releases</span>
+        <p>
+          It is essential that you verify the integrity of the downloaded
+          files using the PGP or MD5 signatures.
+        </p>
+        <p>
+          The PGP signatures can be verified using PGP or GPG.  First
+          download the <a class="doclink" href="http://www.apache.org/dist/avalon/KEYS">KEYS</a>
+          as well as the <code>asc</code> signature file for the particular
+          distribution.  Make sure you get these files from the
+          <a class="doclink" href="http://www.apache.org/dist/avalon/">main distribution
+          directory</a>, rather than from a mirror. Then verify the signatures
+          using
+        </p>
+        <pre class="source">
+% pgpk -a KEYS
+% pgpv name-of-distributed-file.tar.gz.asc
+</pre><div class="source-title"><span class="source-title"/></div>
+        <p>
+          <strong><em>or</em></strong>
+        </p>
+        <pre class="source">
+% pgp -ka KEYS
+% pgp name-of-distributed-file.tar.gz.asc
+</pre><div class="source-title"><span class="source-title"/></div>
+        <p>
+          <strong><em>or</em></strong>
+        </p>
+        <pre class="source">
+% gpg --import KEYS<br/>
+% gpg --verify name-of-distributed-file.tar.gz.asc
+</pre><div class="source-title"><span class="source-title"/></div>
+      </div>
+    </div>
+  </div><div class="footer"><span class="copyright">Copyright null, The Apache Software Foundation All rights reserved.</span><div class="views"><a class="viewlink" id="xmllink" href=""><img src="../../images/xml.gif"/></a></div></div></body></html>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><title>Avalon Central</title><link type="text/css" rel="stylesheet" href="../../../styles/style.css"/></head><body><table class="logobar"><tr><td class="panelleft"><img src="../../../images/feather.jpg"/></td><td class="panelmiddle"><div class="project">Avalon</div><div class="title">Avalon Central</div></td><td class="panelright"/></tr></table><div class="categorybar" dir="\central\tools\maven"><a class="homecategory" href="../../../index.html">
+        Home
+      </a><a class="category" href="../../../planet/components/index.html">Planet</a><a class="category" href="../../../products/runtime/index.html">Products</a><a class="category-selected" href="../../../central/about/index.html">Central</a></div><div class="menubar"><div class="menu"><div class="menu"><div class="menu"><a class="menuitem" href="../../about/index.html">Welcome</a><a class="menuitem" href="../../community/index.html">Community</a><a class="menuitem" href="../../cop/index.html">Concepts</a><a class="menuitem" href="../../resources/index.html">Resources</a><a class="menuitem-selected" href="../../tools/index.html">Developer Tools</a><a class="menuitem" href="../../laboratory/index.html">Avalon Laboratory</a><a class="menuitem" href="../../legacy/index.html">Legacy Content</a><a class="menuitem" href="../../dpml/index.html">DPML</a></div><a class="menuitem" href="../magic/index.html">Magic</a></div><a class="menuitem" href="meta/index.html">Maven Meta Plugin</a><a class="menuitem" href="merlin/index.html">Maven Merlin Plugin</a></div></div><div class="content">
+    <div class="section"><span class="section-header">Merlin Plugin for Maven</span>
+      <div class="subsection"><span class="subsection-header">Goals</span>
+        <table>
+          <tr row="odd"><th>Goal</th><th>Description</th></tr>
+          <tr row="even">
+            <td>merlin:simulate</td>
+            <td>
+             <p>Initiates the deployment of a block based on a 
+             ${maven.build.dir}/classes/BLOCK-INF/block.xml directive. Classes 
+             under the ${maven.build.dir}/classes directory are implicity added
+             to the container classloader.</p>
+            </td>
+          </tr>
+          <tr row="odd">
+            <td>merlin:deploy</td>
+            <td>
+             <p>Initiates the deployment of a block based on a block.xml directive
+             contained in the generated jar file under the path 
+             ${maven.build.dir}/${maven.final.name}.jar.  The jar file is impliicity 
+             included within the deployment classpath.</p>
+            </td>
+          </tr>
+        </table>
+      </div>
+    </div>
+  </div><div class="footer"><span class="copyright">Copyright null, The Apache Software Foundation All rights reserved.</span><div class="views"><a class="viewlink" id="xmllink" href=""><img src="../../../images/xml.gif"/></a></div></div></body></html>
