@@ -31,31 +31,9 @@
     a port of Avalon, it benefits from several features offered by the
     CLR.</p>
 
-    <p>Other important difference of Castle container is its simplicity.
-    Based on Microkernel pattern, the user can easily modify, extend or
-    adapt it to match his requirements. No hard contracts, no obligations.
-    Just good and old Inversion of Control and stills Avalon.</p>
-  </section>
-
-  <section name="More references">
     <p>
-    There are plenty of documents, articles and blog entries about .Net and proxies, 
-    its benefits, its cons and its differences when compared to java implementation.
+    Castle has moved to <a href="http://www.castleproject.org/">http://www.castleproject.org</a>
     </p>
-     <subsection name="Useful links">
-      <ul>
-        <li>
-         <a href="../../cop/index.html">Developing With Avalon</a>:
-         An excellent white paper on the Avalon framework.
-         Recommended reading!
-        </li>
-        <li>
-        <a href="../../cop/index.html">An Introduction to COP</a>:
-         An introduction to Component Oriented Programming and the
-         core Avalon Framework.
-        </li>
-      </ul>
-     </subsection>
   </section>
 
   </body>
