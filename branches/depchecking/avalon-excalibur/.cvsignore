@@ -1,0 +1,4 @@
+excalibur-*
+build
+ant.properties
+*.ipr
