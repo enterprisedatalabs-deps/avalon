@@ -60,7 +60,9 @@
 &lt;project name="gizmo" default="install" basedir="." 
     xmlns:x="antlib:org.apache.avalon.tools"&gt;
 
-  &lt;x:home index=".."/&gt;
+  &lt;!-- Search for an index.xml file from current directory and upwards
+       in the directory structures.  --&gt;
+  &lt;x:home /&gt;
   &lt;import file="${magic.templates}/standard.xml"/&gt;
 
 &lt;/project&gt;</pre><div class="source-title"><span class="source-title" /></div>
@@ -82,8 +84,10 @@
           The default target "install" is a target declared in the 
           imported buildfile <code>${magic.templates}/standard.xml</code>.</li>
         <li>
-          The <code>&lt;x:home index=".."/&gt;</code> triggers
-          the loading of the index file located in the parent directory
+          The <code>&lt;x:home /&gt;</code> triggers
+          the loading of the index file located in the current directory OR
+          in any ascendent parent directory, i.e. the file system will be scanned
+          upwards in the directory structure,
           and from this the construction of the project model that contains
           version information, dependencies, etc.</li>
         <li>
