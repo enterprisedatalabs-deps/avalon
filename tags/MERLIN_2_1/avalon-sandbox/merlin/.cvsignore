@@ -1,0 +1,13 @@
+maven.log
+velocity.log
+build.properties
+target
+logs
+build.xml
+activation-spi
+activation
+TODO.TXT
+bin
+config
+lib
+repository
