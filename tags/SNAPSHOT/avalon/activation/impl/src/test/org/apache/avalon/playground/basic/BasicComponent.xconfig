@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+
+<!--
+The .xconfig file contains the default configuration for the component.
+-->
+
+<configuration>
+   <message>Hello</message>
+</configuration>
+
