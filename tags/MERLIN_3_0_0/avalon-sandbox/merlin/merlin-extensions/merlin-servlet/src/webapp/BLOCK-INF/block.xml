@@ -1,0 +1,12 @@
+
+<block>
+
+  <info>
+    <name>merlin</name>
+  </info>
+
+  <implementation>
+     <!-- include components and subcontainers here -->
+  </implementation>
+
+</block>
