@@ -1,7 +1,6 @@
 RedirectMatch ^/apps(.*) http://avalon.apache.org/planet/components/index.html
 RedirectMatch ^/phoenix(.*) http://avalon.apache.org/central/legacy/index.html
 RedirectMatch ^/excalibur(.*) http://avalon.apache.org/central/legacy/index.html
-RedirectMatch ^/framework(.*) http://avalon.apache.org/products/runtime/reference/component/lifecycle/index.html
 RedirectMatch ^/fortress(.*)  http://avalon.apache.org/central/legacy/index.html
 RedirectMatch ^/sandbox(.*) http://avalon.apache.org/central/laboratory/index.html
 RedirectMatch ^/merlin(.*)  http://avalon.apache.org/products/runtime/index.html
